@@ -14,6 +14,7 @@ none of them depends on an Odoo skill.
 | `oca-web-guidelines` | done; JavaScript, Owl templates and CSS |
 | `oca-migrate-addon` | done; migrating a module between 16.0 and 20.0 |
 | `oca-review-pr` | done; drafts a review for a person to verify and post |
+| `oca-write-openupgrade-scripts` | done; the OpenUpgrade scripts of one module, up to a tested branch and a PR text for a person to post; 20.0 in `versions/` |
 
 Planned for a second batch: `oca-module-docs`, `oca-new-module`, `oca-ci`.
 `oca-ci` would run pre-commit and the module tests locally as the CI does. Two
